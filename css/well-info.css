@@ -99,8 +99,8 @@
   align-self: stretch;
 }
 
-/* 1536px laptops: tighter box so the sidebar fits without feeling cramped */
-@media (min-width: 1536px) and (max-width: 1919.98px) {
+/* 1480px–1919px laptops: tighter box so the sidebar fits without feeling cramped */
+@media (min-width: 1480px) and (max-width: 1919.98px) {
   .well-info {
     padding-block: 10px;
     min-height: 180px;

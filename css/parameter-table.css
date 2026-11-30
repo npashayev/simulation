@@ -4,7 +4,7 @@
   background-color: #2b2b2b;
   table-layout: fixed;
   color: #ebebeb;
-  width: 22vw;
+  width: 23vw;
 }
 
 .second-menu__table-cnr .first-col {
@@ -47,7 +47,7 @@
   text-align: left;
 }
 
-@media (max-width: 1535.98px) {
+@media (max-width: 1479.98px) {
   .second-menu__table-cnr table {
     width: 29vw;
   }

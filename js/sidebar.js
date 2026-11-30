@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var chevron = document.getElementById('sidebarChevron');
 
   function isTogglable() {
-    return window.innerWidth < 1536;
+    return window.innerWidth < 1480;
   }
 
   var isOpen = false;
@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', function () {
         toggleBtn.setAttribute('aria-label', 'Open sidebar');
       }
     } else {
-      // 1536px and above: static sidebar, not togglable
+      // 1480px and above: static sidebar, not togglable
       sidebar.classList.remove('well-sidebar--open');
       isOpen = false;
     }
