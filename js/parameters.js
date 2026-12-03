@@ -348,9 +348,9 @@ const parameterTables = [
       },
       {
         name: "Pompa Çıkışında Sıcaklık",
-        minValue: 35,
-        maxValue: 36.4,
-        currentValue: 35.55,
+        minValue: 0.00,
+        maxValue: 0.05,
+        currentValue: 0.02,
         probability: PROBABILITY / 4,
         unit: "℃",
         isChangeable: true,
